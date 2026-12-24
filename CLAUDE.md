@@ -7,7 +7,7 @@
 
 ## Releases
 
-- A release is made by pushing an annotated `v<version>` tag for a commit on `main`. Never push a tag without the maintainer's OK.
+- A release is made by pushing an annotated `v<version>` tag. Run `git fetch` first, and put the tag on the merged commit on `origin/main`. Never push a tag without the maintainer's OK.
 - The workflow releases plain number tags only, such as `v1.5.1`.
 - The tag, the `## Version` in `LevelHistory.toc` and the first numbered heading in `CHANGELOG.md` must match, and be higher than every earlier release.
 - Never merge a pull request or push to `main`. The maintainer does that.
