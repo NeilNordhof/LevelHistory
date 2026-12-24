@@ -6,6 +6,7 @@ All notable changes to the LevelHistory addon are documented here.
 
 ### Changed
 - Release zips are now named `LevelHistory-<version>.zip` instead of `LevelHistory.zip`. The `LevelHistory` folder inside is unchanged.
+- A tag with a suffix, such as `v1.5.2-ptr`, is no longer released, and is ignored when checking that a new version is higher than the last.
 
 ## [1.5.0] - 2026-10-13
 
