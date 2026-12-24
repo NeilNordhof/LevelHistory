@@ -35,7 +35,7 @@ A `-ptr` version is never tagged.
 
 - Commit to the branch.
 - After each release from `main`, merge `main` into the branch. If that release took the branch's number, move up to the next one.
-- After each merge, check that the `-ptr` section is still on top and holds only this patch's entries.
+- After each merge, check that the `-ptr` section is still on top and holds only this patch's entries. `git diff main -- CHANGELOG.md` should show nothing but that section.
 
 ### Ready
 
