@@ -23,7 +23,7 @@ A patch on a PTR gets its own branch, so it can be made ready while `main` stays
 
 ### Start
 
-1. Branch from `main`, named for the patch, such as `ptr/12.2.0` or `ptr/forever-1.60.2`.
+1. Run `git fetch`, then branch from `origin/main`. Name the branch for the patch, such as `ptr/12.2.0` or `ptr/forever-1.60.2`.
 2. In `LevelHistory.toc`, set `## Version: x.y.z-ptr`, using the next patch number.
 3. Add the PTR's interface number and keep the live ones, as in `## Interface: 120107, 120200, 16001`.
 4. In `CHANGELOG.md`, add a `## [x.y.z-ptr]` section at the top, above `[Unreleased]`.
@@ -34,8 +34,9 @@ A `-ptr` version is never tagged.
 ### During the PTR
 
 - Commit to the branch.
-- After each release from `main`, merge `main` into the branch. If that release took the branch's number, move up to the next one.
-- After each merge, check that the `-ptr` section is still on top and holds only this patch's entries. `git diff main -- CHANGELOG.md` should show nothing but that section.
+- When the maintainer says there is a new PTR build, run the API check under Testing again.
+- After each release from `main`, run `git fetch` and merge `origin/main` into the branch. If that release took the branch's number, move up to the next one.
+- After each merge, check that the `-ptr` section is still on top and holds only this patch's entries. `git diff origin/main -- CHANGELOG.md` should show nothing but that section.
 
 ### Ready
 
@@ -52,9 +53,9 @@ A `-ptr` version is never tagged.
 
 ### Patch day
 
-1. Merge `main` in and check again against the live build.
+1. Run `git fetch`, merge `origin/main` in and check again against the live build.
 2. Drop `-ptr` from the version, and replace the old interface number with the new one.
 3. Rename the CHANGELOG section to the version and date, move anything under `[Unreleased]` into it and remove that heading.
 4. Update the requirement in `README.md`.
 5. The maintainer marks the pull request ready and merges it, then OKs the tag.
-6. Merge `main` into any other open PTR branch.
+6. Run `git fetch` again and merge `origin/main` into any other open PTR branch.
