@@ -1,8 +1,8 @@
-## Interface: 120105, 16001
+## Interface: 120107, 16001
 ## Title: Level History
 ## IconTexture: Interface\Addons\LevelHistory\icon
 ## Author: Dyhrd
-## Version: 1.5.0
+## Version: 1.5.1
 
 ## SavedVariables: Characters
 

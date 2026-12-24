@@ -29,4 +29,4 @@ This addon is one part of the broader WLH (WoW Level History) project:
 
 ## Requirements
 
-- World of Warcraft Retail (Interface 120105+) or World of Warcraft: Forever (Interface 16001+)
+- World of Warcraft Retail (Interface 120107+) or World of Warcraft: Forever (Interface 16001+)
